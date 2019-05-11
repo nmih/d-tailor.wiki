@@ -1,7 +1,7 @@
 ## Make the new Feature class
 1. Create a new feature class containing the method to calculate your feature in ``dtailor/Features/Basic.py``, or make a new module if you'd like
 1. The class must have the method `set_scores` that sets the calculated feature in `self.scores`
-1. You can also manually set `self.mutable_region` to be in the location of this specific feature, in order to target mutagenesis to the region
+1. You can also manually set `self.mutable_region` to be in the location of this specific feature, in order to target mutagenesis to the region. The LocalGC class is a good example of how to do this.
 
 ## Add the feature to GenericDesigner and incorporate this feature into tests
 1. In `dtailor/RunningExamples/Designer/GenericDesigner.py`, add your feature to the `configureSolution` method
